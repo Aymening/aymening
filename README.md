@@ -25,7 +25,7 @@
 
 I'm **Aymen**, a technology student at **Zone01 Oujda** focused on **DevOps, DevSecOps and Cybersecurity**.
 
-I enjoy understanding how infrastructure works underneath the tools — from **Linux and networking** to **containers, Kubernetes, automation and security**.
+I enjoy understanding how infrastructure works underneath the tools, from **Linux and networking** to **containers, Kubernetes, automation and security**.
 
 ```bash
 aymen@devsecops:~$ whoami
