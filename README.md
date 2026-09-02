@@ -1,78 +1,143 @@
-# Hi, I'm Aymen 👋
+# 👋 Hi, I'm Aymen
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&center=true&vCenter=true&width=750&lines=Software+Developer+%F0%9F%92%BB;DevOps+%26+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Backend+%7C+Frontend+%7C+Systems;Docker+%7C+Kubernetes+%7C+Linux;Learning+DevSecOps+%26+Cybersecurity+%F0%9F%94%90" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&pause=900&center=true&vCenter=true&width=850&lines=DevOps+%7C+DevSecOps+%7C+Cybersecurity;Linux+%7C+Docker+%7C+Kubernetes;Infrastructure+%7C+Networking+%7C+Automation;Build+%E2%86%92+Deploy+%E2%86%92+Monitor+%E2%86%92+Secure" />
 
-<br/>
+<br>
 
-### 🚀 Building software. Understanding systems. Automating everything.
+### ⚙️ DevOps • ☸️ Kubernetes • 🐳 Containers • 🔐 Security • 🌐 Networking
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&style=for-the-badge" alt="Profile views"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&style=for-the-badge" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-I'm **Aymen**, a Software Developer trained through the project-based and peer-learning environment at **Zone01 Oujda**.
+I'm **Aymen**, a technology student at **Zone01 Oujda**, focused on understanding how modern infrastructure works from development to production.
 
-My learning journey goes beyond simply writing code. I enjoy understanding what happens **under the hood** — from operating systems and networking to containers, databases, backend architecture, Kubernetes and distributed applications.
+My main direction is:
 
-```text
-💻 Software Development
-⚙️ Backend Engineering
-🌐 Networking
-🐳 Containerization
-☸️ Kubernetes & Orchestration
-☁️ DevOps
-🔐 DevSecOps & Cybersecurity
-🧠 Systems Programming
-🏗️ Software Architecture
+<div align="center">
+
+## `DevOps → Cloud → Security → DevSecOps`
+
+</div>
+
+I enjoy working with infrastructure, Linux systems, containers, networking, automation and Kubernetes.
+
+Instead of only learning how to use tools, I like understanding **what happens underneath them**.
+
+```bash
+$ whoami
+
+DevOps & DevSecOps enthusiast
+Linux user
+Kubernetes learner
+Infrastructure builder
+Networking enthusiast
+Security-focused engineer
+Automation lover
 ```
-
-🎯 My current direction is toward **DevOps + Cybersecurity → DevSecOps**.
 
 ---
 
-# 🧠 Technical Knowledge
+# 🚀 Main Focus
+
+```yaml
+focus:
+  devops:
+    - Linux
+    - Docker
+    - Kubernetes
+    - K3s
+    - CI/CD
+    - Automation
+    - Infrastructure
+
+  devsecops:
+    - Secure CI/CD
+    - Secrets Management
+    - Container Security
+    - Kubernetes Security
+    - Infrastructure Security
+    - Secure Deployment
+
+  cybersecurity:
+    - Networking
+    - Linux Security
+    - Access Control
+    - System Security
+    - Network Security
+    - Security Fundamentals
+```
+
+---
+
+# 🧰 DevOps Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,kubernetes,git,github,githubactions,nginx" />
+
+</div>
+
+<br>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 💻 Programming Languages
+### 🐧 Linux
 
-* Java
-* Go
-* Rust
-* Python
-* JavaScript
-* TypeScript
-* SQL
-* Bash / Shell
+* Linux CLI
+* Ubuntu
+* Bash
+* Processes
+* Services
+* Environment variables
+* File permissions
+* Signals
+* Background processes
+* Logs
+* PID management
+* Networking commands
 
 </td>
 
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🏗️ Software Engineering
+### 🐳 Containers
 
-* Object-Oriented Programming
-* REST APIs
-* MVC Architecture
-* Dependency Injection
-* Authentication & Authorization
-* JWT
-* ORM
-* HTTP / HTTP 1.1
-* Client–Server Architecture
-* Microservices
-* Event-driven systems
-* Concurrent programming
+* Docker
+* Dockerfiles
+* Docker Images
+* Containers
+* Docker Compose
+* Volumes
+* Networks
+* Environment variables
+* Restart policies
+* Container lifecycle
+
+</td>
+
+<td width="33%" valign="top">
+
+### ☸️ Kubernetes
+
+* Pods
+* Deployments
+* ReplicaSets
+* Services
+* StatefulSets
+* ConfigMaps
+* Secrets
+* Persistent Storage
+* HPA
+* K3s
 
 </td>
 </tr>
@@ -80,147 +145,27 @@ My learning journey goes beyond simply writing code. I enjoy understanding what 
 
 ---
 
-# ⚡ Tech Stack
+# ☸️ Kubernetes
 
-## 👨‍💻 Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,go,rust,python,javascript,typescript,bash" />
-
-</p>
-
----
-
-## 🎨 Frontend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,nextjs" />
-
-</p>
-
-### Experience with
+Kubernetes is one of the technologies I'm currently focusing on the most.
 
 ```text
-Angular
-Next.js
-JavaScript
-TypeScript
-HTML5
-CSS3
-DOM manipulation
-Custom JavaScript frameworks
-Responsive Web Development
+                    Kubernetes Cluster
+                           │
+            ┌──────────────┼──────────────┐
+            │              │              │
+            ▼              ▼              ▼
+       Deployment      StatefulSet      Service
+            │              │
+            ▼              ▼
+       ReplicaSet          Pods
+            │
+      ┌─────┼─────┐
+      ▼     ▼     ▼
+     Pod   Pod   Pod
 ```
 
----
-
-## ⚙️ Backend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,java,go,python" />
-
-</p>
-
-### Backend concepts I've worked with
-
-* Spring Boot
-* Spring Security
-* Spring MVC
-* REST APIs
-* JWT Authentication
-* JPA
-* Hibernate
-* JDBC
-* Java NIO
-* HTTP servers
-* Middleware
-* API gateways
-* Microservices
-* WebSockets
-* CGI
-* File uploads
-* Connection handling
-
----
-
-# 🍃 Spring Ecosystem
-
-```java
-Spring Boot
-Spring MVC
-Spring Security
-Spring Data JPA
-Hibernate
-JPA
-JWT Authentication
-Dependency Injection
-IoC
-ApplicationContext
-BeanFactory
-SecurityContext
-@Transactional
-Tomcat
-CORS
-CSRF
-```
-
-I enjoy understanding how Spring works internally instead of only using annotations.
-
----
-
-# 🗄️ Databases
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite,prisma" />
-
-</p>
-
-### Experience with
-
-* PostgreSQL
-* MySQL
-* SQLite
-* Prisma ORM
-* Hibernate ORM
-* JPA
-* JDBC
-* Database relationships
-* Database persistence
-* SQL queries
-* Database-backed APIs
-
----
-
-# 🐳 Containers & DevOps
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,git,github,githubactions" />
-
-</p>
-
-### 🐳 Docker
-
-```text
-Docker Images
-Dockerfiles
-Base Images
-Containers
-Docker Compose
-Volumes
-Networks
-Bridge Networking
-Container Lifecycle
-Restart Policies
-Environment Variables
-Multi-container Applications
-```
-
-### ☸️ Kubernetes / K3s
+### Topics I have studied
 
 ```text
 Pods
@@ -231,70 +176,198 @@ StatefulSets
 Horizontal Pod Autoscaling
 Secrets
 ConfigMaps
-Persistent Storage
+Persistent Volumes
 Container Orchestration
 Scaling
-Self-healing
-K3s Clusters
-Microservice Deployment
+Self-Healing
+Service Discovery
+K3s
+Microservices Deployment
 ```
 
-I am currently strengthening my knowledge of Kubernetes architecture and production deployment strategies.
+I'm continuing deeper into:
+
+```text
+RBAC
+Network Policies
+Resource Limits
+Namespaces
+Ingress
+Monitoring
+Observability
+Kubernetes Security
+High Availability
+Production Kubernetes
+```
 
 ---
 
-# ☸️ Kubernetes Architecture
+# 🐳 Docker
 
-```text
-                 ┌─────────────────────────┐
-                 │      Kubernetes         │
-                 │        Cluster          │
-                 └───────────┬─────────────┘
-                             │
-                   ┌─────────▼─────────┐
-                   │    Deployment     │
-                   └─────────┬─────────┘
-                             │
-                   ┌─────────▼─────────┐
-                   │    ReplicaSet     │
-                   └─────────┬─────────┘
-                             │
-                  ┌──────────┼──────────┐
-                  ▼          ▼          ▼
-                Pod        Pod        Pod
+Docker is a core part of my DevOps journey.
+
+```dockerfile
+Infrastructure
+     ↓
+Dockerfile
+     ↓
+Docker Image
+     ↓
+Container
+     ↓
+Docker Network
+     ↓
+Volumes
+     ↓
+Application Stack
 ```
 
-Currently learning deeper concepts around:
+### Knowledge
 
-* Kubernetes scheduling
-* Resource management
-* Horizontal scaling
-* Stateful workloads
+```text
+Docker Images
+Base Images
+Containers
+Dockerfiles
+Docker Compose
+Volumes
+Bind Mounts
+Docker Networks
+Bridge Networks
+Container Isolation
+Environment Variables
+Container Lifecycle
+Restart Policies
+Multi-container Architecture
+```
+
+---
+
+# 🔐 DevSecOps
+
+<div align="center">
+
+### Security should not be added after deployment.
+
+### Security should be part of the pipeline.
+
+</div>
+
+```text
+Developer
+   │
+   ▼
+  Git
+   │
+   ▼
+Build
+   │
+   ▼
+Security Checks
+   │
+   ▼
+Container Image
+   │
+   ▼
+Image Security
+   │
+   ▼
+Kubernetes
+   │
+   ▼
+Monitoring
+   │
+   ▼
+Production
+```
+
+### Areas I'm studying
+
+* Secure CI/CD pipelines
 * Secrets management
-* Service discovery
-* High availability
-* CI/CD integration
+* Container isolation
+* Docker security
+* Kubernetes security
+* Authentication
+* Authorization
+* Access control
+* Infrastructure hardening
+* Principle of least privilege
+* Vulnerability management
+* Secure deployment strategies
+* Network segmentation
+* Secure configuration
+
+---
+
+# 🛡️ Cybersecurity
+
+My cybersecurity learning is strongly connected to **systems, networking and infrastructure**.
+
+```text
+              Cybersecurity
+                    │
+       ┌────────────┼────────────┐
+       │            │            │
+       ▼            ▼            ▼
+    Network       Linux      Infrastructure
+    Security     Security       Security
+       │            │            │
+       └────────────┼────────────┘
+                    ▼
+                 DevSecOps
+```
+
+### Security Topics
+
+```text
+Linux Security
+Networking
+TCP/IP
+Ports & Services
+Authentication
+Authorization
+Permissions
+Access Control
+Secrets
+Environment Variables
+Network Segmentation
+Container Isolation
+Infrastructure Security
+Secure Configuration
+Security Monitoring
+```
 
 ---
 
 # 🌐 Networking
 
-<p align="center">
+A strong networking foundation is essential for both **DevOps and Cybersecurity**.
 
-<img src="https://skillicons.dev/icons?i=linux,bash,nginx" />
+I've studied networking practically using **Cisco Packet Tracer** and Linux.
 
-</p>
-
-I have studied networking both theoretically and practically using **Cisco Packet Tracer** and Linux networking tools.
+```text
+Internet
+   │
+   ▼
+ Router
+   │
+   ▼
+ Switch
+   │
+   ├──────────┬──────────┐
+   ▼          ▼          ▼
+ Host A      Host B     Server
+```
 
 ### Networking Knowledge
 
 ```text
 OSI Model
-TCP/IP
+TCP/IP Model
 IPv4
-CIDR
 Subnetting
+CIDR
 Routing
 Switching
 Network Interfaces
@@ -302,491 +375,473 @@ Default Gateways
 DNS
 HTTP
 TCP
+UDP
 Ports
 Sockets
-Client / Server Communication
+Client / Server Architecture
 ```
 
-### CIDR & Subnetting
+---
+
+# 🧮 Subnetting
 
 ```text
 /24
 /25
 /29
 /30
-
-Hosts = 2^(32 - CIDR) - 2
 ```
-
-### Devices
 
 ```text
-Hub
- ↓
-Switch
- ↓
-Router
- ↓
-Internet / Other Networks
+Total addresses = 2^(32 - CIDR)
+
+Traditional usable hosts =
+2^(32 - CIDR) - 2
 ```
 
-I also practice configuring router interfaces, networks and routes using Cisco networking equipment simulations.
+Understanding subnetting helps me understand:
+
+* Network segmentation
+* Infrastructure architecture
+* Kubernetes networking
+* Private networks
+* Security boundaries
+* Cloud networking
 
 ---
 
-# 🐧 Linux & Systems
+# 🐧 Linux
 
-<p align="center">
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash" />
 
-</p>
+</div>
 
-### Knowledge
+Linux is at the center of my DevOps learning.
 
-* Linux command line
-* Shell scripting
-* Processes
-* Environment variables
-* File permissions
-* Networking commands
-* Services
-* Process IDs
-* Signals
-* Background services
-* System resource management
-* Server environments
+### I work with
 
----
-
-# 🧠 Systems Programming
-
-One of the areas I particularly enjoy is understanding how systems work internally.
-
-I've worked with:
-
-```text
-Java NIO
-Selectors
-SelectionKey
-ServerSocketChannel
-SocketChannel
-Event Loops
-Non-blocking I/O
-HTTP Parsing
-Keep-Alive Connections
-Chunked Transfer Encoding
-Request / Response Processing
+```bash
+processes
+services
+signals
+permissions
+logs
+environment_variables
+network_interfaces
+shell_commands
+background_processes
+pid_management
+filesystem
+system_resources
 ```
 
----
-
-# 📡 Messaging & Distributed Systems
-
-### Technologies / Concepts
-
-```text
-RabbitMQ
-Message Queues
-Producers
-Consumers
-Microservices
-API Gateways
-Service Communication
-Event-driven Architecture
-```
+I'm continuously improving my Linux administration and security knowledge.
 
 ---
 
-# 🛠️ Tools
+# ⚙️ Automation
 
-<p align="center">
+One of the main ideas I like about DevOps:
 
-<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,maven,npm,docker,kubernetes,postman" />
+> If you need to repeat something manually, try to automate it.
 
-</p>
+I've worked with automation concepts using:
 
 ```text
-Git
-GitHub
-VS Code
-IntelliJ IDEA
-Maven
-npm
-Postman
-Docker
+Bash
+Python
+Linux Services
+Scheduled Tasks
+Background Processes
+GitHub Actions
+Containers
 Kubernetes
-K3s
-Cisco Packet Tracer
-RabbitMQ
-Nginx
 ```
 
 ---
 
-# 🚀 Projects & Experience
+# 💾 Backup Manager
 
-## ☸️ Orchestrator — Kubernetes Microservices
+I built a **Linux Backup Manager** to practice automation and system administration.
 
-A complete microservices architecture deployed inside a **K3s Kubernetes cluster**.
+```text
+backup_manager
+      │
+      ├── start
+      ├── stop
+      ├── status
+      ├── add
+      ├── remove
+      └── update
+```
 
 ### Concepts
 
-* Kubernetes Deployments
-* PostgreSQL databases
-* Microservices
-* Services
-* Scaling
-* StatefulSets
-* Horizontal Pod Autoscaling
-* Kubernetes Secrets
-* Docker images
-* Container orchestration
-
----
-
-## 🌐 LocalServer — HTTP/1.1 Server
-
-A custom HTTP server built using **Java NIO**.
-
-### Features / Concepts
-
 ```text
-ServerSocketChannel
-SocketChannel
-Selector
-SelectionKey
-Non-blocking I/O
-HTTP Parsing
-Static Files
-Error Pages
-CGI
-File Uploads
-Keep-Alive
-Chunked Requests
-Request Body Limits
-Multiple Ports
-```
-
-This project helped me understand what happens behind frameworks such as Spring and traditional web servers.
-
----
-
-## 📝 01Blog
-
-Full-stack blogging platform.
-
-### Backend
-
-```text
-Java
-Spring Boot
-Spring Security
-JWT
-JPA
-Hibernate
-MySQL
-REST APIs
-```
-
-### Frontend
-
-```text
-Angular
-TypeScript
-HTML
-CSS
-```
-
-### Features
-
-* User registration
-* Authentication
-* JWT authorization
-* Posts
-* Comments
-* Likes
-* User profiles
-
----
-
-## 💰 Freelancer Finance Tracker
-
-Full-stack SaaS-style finance application.
-
-### Stack
-
-```text
-Next.js
-TypeScript
-PostgreSQL
-Prisma
-NextAuth
-```
-
-### Features
-
-* Revenue tracking
-* Expense tracking
-* Tasks
-* Invoices
-* Authentication
-* Financial dashboards
-* Subscription architecture
-
----
-
-## 💾 Backup Manager
-
-Linux backup management system written in **Python**.
-
-### Features
-
-```text
-Scheduled backups
-Backup services
-PID management
+Automated backups
+Background services
+Process management
+PID files
 Logs
+Scheduling
 .tar archives
-Background processes
-CLI management
-```
-
-Commands include:
-
-```bash
-start
-stop
-status
-add
-remove
-update
+Linux filesystem
+Service lifecycle
 ```
 
 ---
 
-## 🌐 Deep-in-Net
+# 📡 Distributed Infrastructure
 
-Networking project focused on understanding computer networks from the ground up.
+I have also explored technologies and concepts used in distributed environments.
+
+```text
+Microservice A
+     │
+     ▼
+ Message Queue
+     │
+     ▼
+Microservice B
+```
 
 ### Topics
 
-* IP addressing
-* CIDR
-* Subnetting
-* Routers
-* Switches
-* Network interfaces
-* Routing
-* TCP/IP
-* OSI model
-* Cisco Packet Tracer
-* Linux networking
+* RabbitMQ
+* Message Queues
+* Producers
+* Consumers
+* Service communication
+* Event-driven architecture
+* API gateways
+* Distributed applications
 
 ---
 
-## 🦀 Rust Projects
-
-I've also built multiple projects and exercises using **Rust**, covering algorithmic thinking and lower-level programming.
-
-Examples include:
+# 🏗️ Infrastructure Architecture
 
 ```text
-Matrix manipulation
-RPN Calculator
-Insertion Sort
-DDA Algorithm
-Chaikin Algorithm
-Queues
-Shell development
-SDL2 projects
-Collision / Intersection logic
+                       INTERNET
+                          │
+                          ▼
+                    ┌───────────┐
+                    │   NGINX   │
+                    └─────┬─────┘
+                          │
+                     Load / Route
+                          │
+              ┌───────────┴───────────┐
+              │                       │
+              ▼                       ▼
+         Kubernetes               Services
+           Cluster
+              │
+      ┌───────┼────────┐
+      │       │        │
+      ▼       ▼        ▼
+     Pod     Pod      Pod
+      │
+      └───────┬────────┘
+              ▼
+          Database
 ```
 
 ---
 
-## 🐹 Go Projects
+# 🚀 Kubernetes Project
 
-Using Go, I've worked with:
+## Orchestrator
+
+One of my projects focuses on deploying a complete architecture using **K3s and Kubernetes**.
+
+### Technologies & Concepts
 
 ```text
-HTTP servers
-Web applications
-SQLite
-WebSockets
-Concurrency concepts
-Backend architecture
+Kubernetes
+K3s
+Docker
+PostgreSQL
+Microservices
+Deployments
+Services
+StatefulSets
+Horizontal Pod Autoscaling
+Secrets
+Persistent Storage
+Container Orchestration
 ```
 
-Including a full web forum project using:
+### Architecture
 
 ```text
-Go
-SQLite
-Gorilla WebSocket
-HTTP
-Authentication
+                   Kubernetes Cluster
+
+        ┌──────────────────────────────────┐
+        │                                  │
+        │       Application Services       │
+        │                                  │
+        │   Pod ── Pod ── Pod              │
+        │         ▲                        │
+        │         │                        │
+        │    ReplicaSet                    │
+        │         ▲                        │
+        │         │                        │
+        │    Deployment                    │
+        │                                  │
+        └──────────────────────────────────┘
+                       │
+                       ▼
+                  PostgreSQL
 ```
 
 ---
 
-# 🏛️ Architecture Knowledge
+# 🌐 Networking Project
 
-I'm continuously developing my understanding of how modern applications are structured.
+## Deep-in-Net
+
+A networking project focused on understanding how computers communicate.
+
+### Studied
 
 ```text
-Client
-  │
-  ▼
-Frontend
-  │
-  ▼
-API Gateway
-  │
-  ├──────────────┬──────────────┐
-  ▼              ▼              ▼
-Service A     Service B      Service C
-  │              │              │
-  ▼              ▼              ▼
-Database      Database       Queue
-                                │
-                                ▼
-                            Consumer
+Cisco Packet Tracer
+IPv4 Addressing
+CIDR
+Subnetting
+Switches
+Routers
+Interfaces
+Routing
+TCP/IP
+OSI Model
+Linux Networking
 ```
 
-Areas of interest:
-
-* Microservices
-* Distributed systems
-* Container orchestration
-* Backend architecture
-* Infrastructure
-* Security
-* Scalability
-* Reliability
+This knowledge provides an important base for my cybersecurity and cloud journey.
 
 ---
 
-# 🔐 DevSecOps Journey
-
-My long-term specialization is moving toward:
+# 🔄 CI/CD
 
 <div align="center">
 
-### Development → DevOps → Security → DevSecOps
+```text
+CODE
+ │
+ ▼
+GIT
+ │
+ ▼
+BUILD
+ │
+ ▼
+TEST
+ │
+ ▼
+SECURITY
+ │
+ ▼
+CONTAINER
+ │
+ ▼
+DEPLOY
+ │
+ ▼
+MONITOR
+```
 
 </div>
 
-```text
-            CODE
-              │
-              ▼
-             GIT
-              │
-              ▼
-          CI / CD
-              │
-              ▼
-           DOCKER
-              │
-              ▼
-         KUBERNETES
-              │
-              ▼
-      MONITOR + SECURE
-              │
-              ▼
-          PRODUCTION
-```
-
-### Currently developing knowledge in
-
-* CI/CD
-* Infrastructure
-* Linux administration
-* Kubernetes
-* Container security
-* Networking
-* Application security
-* Secure software development
-* Secrets management
-* DevOps automation
-* DevSecOps practices
-
----
-
-# 📚 Currently Learning
+My goal is to build pipelines where:
 
 ```yaml
-focus:
-  - Advanced Kubernetes
-  - DevOps Engineering
-  - CI/CD
-  - Cloud Infrastructure
-  - Cybersecurity
-  - DevSecOps
-  - Linux
-  - Networking
-  - System Architecture
-  - Distributed Systems
+pipeline:
+  - code
+  - build
+  - test
+  - scan
+  - package
+  - deploy
+  - monitor
+  - secure
 ```
 
 ---
 
-# 🧩 How I Learn
+# 🔒 DevSecOps Pipeline Vision
 
-```javascript
-while (alive) {
-    learn();
-    build();
-    breakThings();
-    understandWhy();
-    fix();
-    improve();
-}
+```text
+                  ┌──────────────┐
+                  │     CODE     │
+                  └──────┬───────┘
+                         │
+                         ▼
+                  ┌──────────────┐
+                  │     GIT      │
+                  └──────┬───────┘
+                         │
+                         ▼
+                  ┌──────────────┐
+                  │    CI/CD     │
+                  └──────┬───────┘
+                         │
+               ┌─────────┼─────────┐
+               │         │         │
+               ▼         ▼         ▼
+             TEST       SAST      SCAN
+               │         │         │
+               └─────────┼─────────┘
+                         ▼
+                    DOCKER IMAGE
+                         │
+                         ▼
+                  IMAGE SECURITY
+                         │
+                         ▼
+                    KUBERNETES
+                         │
+                         ▼
+                     MONITOR
+                         │
+                         ▼
+                    PRODUCTION
 ```
-
-I prefer learning by **building real projects**, debugging problems and understanding why technologies behave the way they do.
 
 ---
 
-# 🎯 Career Direction
+# 🧠 Currently Learning
+
+```yaml
+currently_learning:
+
+  kubernetes:
+    - Advanced Kubernetes
+    - Cluster Architecture
+    - RBAC
+    - Network Policies
+    - Security
+    - Scaling
+
+  devops:
+    - CI/CD
+    - Infrastructure Automation
+    - Monitoring
+    - Observability
+    - Linux Administration
+
+  cybersecurity:
+    - Linux Security
+    - Network Security
+    - System Hardening
+    - Vulnerability Management
+    - Access Control
+
+  devsecops:
+    - Secure Pipelines
+    - Container Security
+    - Kubernetes Security
+    - Secrets Management
+```
+
+---
+
+# 🗺️ My Roadmap
 
 <div align="center">
 
 ```text
-Software Engineer
-       ↓
-Backend / Systems
-       ↓
-DevOps Engineer
-       ↓
-Cloud & Infrastructure
-       ↓
-Cybersecurity
-       ↓
-DevSecOps Engineer
+                  Linux
+                    │
+                    ▼
+               Networking
+                    │
+                    ▼
+                  Docker
+                    │
+                    ▼
+               Kubernetes
+                    │
+                    ▼
+                  CI/CD
+                    │
+                    ▼
+                  Cloud
+                    │
+                    ▼
+              Cybersecurity
+                    │
+                    ▼
+                DevSecOps
 ```
 
 </div>
 
 ---
 
-# 📊 GitHub Statistics
+# 🎯 Career Goal
+
+My goal is to become a strong:
+
+<div align="center">
+
+## 🛡️ DevSecOps Engineer
+
+</div>
+
+with solid knowledge across:
+
+```text
+Development
+     +
+Linux
+     +
+Networking
+     +
+Containers
+     +
+Kubernetes
+     +
+Cloud
+     +
+Automation
+     +
+Cybersecurity
+     =
+DEVSECOPS
+```
+
+---
+
+# 🧰 Tools & Technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,kubernetes,git,github,githubactions,nginx,postgres" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+`Linux` • `Docker` • `Docker Compose` • `Kubernetes` • `K3s`
+`Git` • `GitHub` • `GitHub Actions` • `Bash` • `Nginx`
+`PostgreSQL` • `RabbitMQ` • `Cisco Packet Tracer`
+
+</div>
+
+---
+
+# 📊 GitHub Stats
 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&count_private=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" />
-
-</div>
-
----
-
-# 🔥 Contribution Streak
-
-<div align="center">
+<br>
 
 <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true" />
 
@@ -794,7 +849,7 @@ DevSecOps Engineer
 
 ---
 
-# 📈 Activity
+# 📈 GitHub Activity
 
 <div align="center">
 
@@ -804,22 +859,64 @@ DevSecOps Engineer
 
 ---
 
-# 🐍 Contributions
+# 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
 ---
 
-# 💡 Developer Mindset
+# 💻 Terminal
 
-> **Don't just learn how to use a technology. Understand why it exists and how it works underneath.**
+```bash
+aymen@devsecops:~$ cat goals.txt
 
-```text
-Learn → Build → Break → Debug → Understand → Improve → Repeat
+[+] Master Linux
+[+] Understand Networking
+[+] Learn Docker
+[*] Master Kubernetes
+[*] Build CI/CD pipelines
+[*] Learn Cloud Infrastructure
+[*] Learn Cybersecurity
+[*] Secure Infrastructure
+[*] Master DevSecOps
+
+aymen@devsecops:~$ _
+```
+
+---
+
+# ⚡ Philosophy
+
+<div align="center">
+
+### Build it.
+
+### Automate it.
+
+### Deploy it.
+
+### Monitor it.
+
+### Secure it.
+
+### Improve it.
+
+</div>
+
+```bash
+while true; do
+    learn
+    build
+    automate
+    deploy
+    monitor
+    secure
+    improve
+done
 ```
 
 ---
@@ -829,15 +926,15 @@ Learn → Build → Break → Debug → Understand → Improve → Repeat
 <div align="center">
 
 <a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
 <a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github">
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 
 </div>
@@ -846,12 +943,10 @@ Learn → Build → Break → Debug → Understand → Improve → Repeat
 
 <div align="center">
 
-### ⚡ Code. Build. Deploy. Secure. Repeat.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&center=true&vCenter=true&width=700&lines=Infrastructure+is+code.;Automation+is+power.;Security+is+not+optional.;DevOps+%2B+Security+%3D+DevSecOps." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Always+Learning...;Always+Building...;Always+Improving..." />
+<br>
 
-<br/>
-
-**Thanks for visiting my profile! 🚀**
+### `⚙️ BUILD → 🚀 DEPLOY → 📊 MONITOR → 🔐 SECURE`
 
 </div>
